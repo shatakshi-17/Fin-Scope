@@ -1,0 +1,42 @@
+# --- Secrets (never commit) ---
+.env
+.env.local
+.env.*.local
+
+# --- Docker local dev overrides (see FINAL_PLAN §3) ---
+docker-compose.override.yml
+
+# --- Node / ingestion ---
+node_modules/
+npm-debug.log*
+dist/
+*.tsbuildinfo
+
+# --- Python / workers (uv) ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage/
+
+# --- Frontend / terminal ---
+terminal/dist/
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
+
+docs/
+prompt.txt
